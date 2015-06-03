@@ -1,3 +1,3 @@
-Test1
+[About](https://github.com/XSockets/XSockets.NET-V5/wiki)
 
-Test2
+[Setup](https://github.com/XSockets/XSockets.NET-V5/wiki)
